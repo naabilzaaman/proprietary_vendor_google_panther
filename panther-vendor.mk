@@ -742,7 +742,6 @@ PRODUCT_PACKAGES += \
     DMService \
     AICorePrebuilt \
     DevicePersonalizationAiAiPrebuiltPixel2022 \
-    SettingsIntelligenceGooglePrebuilt \
     DiagMon \
     EuiccGoogle \
     HotwordEnrollmentOKGoogleFUSIONPro \
