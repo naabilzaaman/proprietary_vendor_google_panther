@@ -741,7 +741,6 @@ PRODUCT_PACKAGES += \
     DCMO \
     DMService \
     AICorePrebuilt \
-    DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationAiAiPrebuiltPixel2022 \
     SettingsIntelligenceGooglePrebuilt \
     DiagMon \
