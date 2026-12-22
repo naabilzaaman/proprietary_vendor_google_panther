@@ -2860,3 +2860,6 @@ PRODUCT_PACKAGES += \
     umfw_stat_tool \
     usf_stats \
     wfc-pkt-router
+
+PRODUCT_PACKAGES += \
+    AICorePrebuilt
