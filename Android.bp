@@ -1028,9 +1028,18 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
+    shared_libs: [
+     "libaconfig_storage_read_api_cc",
+     "libbase",
+     "libc++",
+     "libc",
+     "libdl",
+     "liblog",
+     "libm",
+ ],
+ compile_multilib: "both",
+ prefer: true,
+ soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -7245,7 +7254,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -7274,7 +7282,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -7292,7 +7299,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libExynosHWCService.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V24-ndk",
+                "com.google.hardware.pixel.display-V23-ndk",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -7630,7 +7637,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libexynosdisplay.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V24-ndk",
+                "com.google.hardware.pixel.display-V23-ndk",
                 "liblog",
                 "libcutils",
                 "libhardware",
@@ -9697,7 +9704,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.composer.hwc3-service.pixel",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V24-ndk",
+                "com.google.hardware.pixel.display-V23-ndk",
                 "android.hardware.graphics.composer3-V5-ndk",
                 "android.hardware.graphics.composer@2.1-resources",
                 "android.hardware.graphics.composer@2.2-resources",
@@ -10699,7 +10706,6 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -11566,3 +11572,4 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
