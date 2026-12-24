@@ -11562,6 +11562,15 @@ cc_prebuilt_binary {
 
 cc_prebuilt_library_shared {
     name: "usf_sensor_hal_flags_c_lib",
+    shared_libs: [
+        "libaconfig_storage_read_api_cc",
+        "libbase",
+        "libc++",
+        "libc",
+        "libdl",
+        "liblog",
+        "libm",
+    ],
     owner: "google",
     strip: {
         none: true,
