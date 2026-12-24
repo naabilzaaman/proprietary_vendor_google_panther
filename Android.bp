@@ -1084,6 +1084,15 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    shared_libs: [
+        "libaconfig_storage_read_api_cc",
+        "libbase",
+        "libc++",
+        "libc",
+        "libdl",
+        "liblog",
+        "libm",
+    ],
     compile_multilib: "both",
     prefer: true,
     soc_specific: true,
@@ -10678,6 +10687,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "gpsd",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
