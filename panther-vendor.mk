@@ -656,6 +656,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/panther/proprietary/product/etc/permissions/com.android.sdm.plugins.connmo.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.sdm.plugins.connmo.xml \
     vendor/google/panther/proprietary/product/etc/permissions/com.android.sdm.plugins.dcmo.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.sdm.plugins.dcmo.xml \
     vendor/google/panther/proprietary/product/etc/permissions/com.android.sdm.plugins.diagmon.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.sdm.plugins.diagmon.xml \
+    vendor/google/panther/proprietary/product/etc/permissions/com.google.android.feature.aicore_gms_onboarded.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.feature.aicore_gms_onboarded.xml \
     vendor/google/panther/proprietary/product/etc/permissions/com.google.omadm.trigger.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.omadm.trigger.xml \
     vendor/google/panther/proprietary/product/etc/permissions/com.google.pixel.camera.connectivity.impl.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.pixel.camera.connectivity.impl.xml \
     vendor/google/panther/proprietary/product/etc/permissions/com.google.pixel.camera.services.cameraidremapper.impl.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.pixel.camera.services.cameraidremapper.impl.xml \
@@ -733,6 +734,7 @@ PRODUCT_PACKAGES += \
     libhbmsvmanager_jni \
     NowPlayingPrebuilt \
     VZWAPNLib \
+    AICorePrebuilt-aicore_20260703.00_RC01 \
     AppDirectedSMSService \
     CarrierSettings \
     CarrierWifi \
