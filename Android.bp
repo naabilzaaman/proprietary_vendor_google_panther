@@ -7308,7 +7308,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libExynosHWCService.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -7646,7 +7646,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libexynosdisplay.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "liblog",
                 "libcutils",
                 "libhardware",
@@ -8019,7 +8019,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libpixelstats.so",
             ],
             shared_libs: [
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "libbase",
                 "libz",
                 "libbinder_ndk",
@@ -9713,7 +9713,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.composer.hwc3-service.pixel",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "android.hardware.graphics.composer3-V5-ndk",
                 "android.hardware.graphics.composer@2.1-resources",
                 "android.hardware.graphics.composer@2.2-resources",
@@ -10154,7 +10154,7 @@ cc_prebuilt_binary {
                 "libprotobuf-cpp-lite-6.33.5-absl20260526",
                 "libjsoncpp",
                 "pixel-power-ext-V2-ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "libfmq",
                 "libc++",
@@ -10297,7 +10297,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libnl",
                 "libbinder_ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.power-V1-ndk",
                 "android.hardware.thermal-V3-ndk",
                 "thermal-budget-interface-ndk",
@@ -10329,7 +10329,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "android.hardware.usb-V4-ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.thermal-V1-ndk",
                 "android.hardware.thermal@1.0",
                 "android.hardware.thermal@2.0",
