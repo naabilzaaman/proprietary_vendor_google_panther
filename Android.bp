@@ -5811,7 +5811,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.frameworks.stats-V2-ndk",
                 "android.hardware.common-V2-ndk",
-                "com.google.hardware.pixel.display-V15-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "vendor.google.whitechapel.audio.extension-V5-ndk",
                 "libaoc",
                 "libbinder_ndk",
@@ -5844,7 +5844,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.frameworks.stats-V2-ndk",
                 "android.hardware.common-V2-ndk",
-                "com.google.hardware.pixel.display-V15-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "vendor.google.whitechapel.audio.extension-V5-ndk",
                 "libaoc",
                 "libbinder_ndk",
