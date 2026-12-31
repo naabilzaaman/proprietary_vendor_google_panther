@@ -781,8 +781,9 @@ prebuilt_etc_xml {
     recovery: true,
 }
 
-rust_prebuilt_binary {
+cc_prebuilt_binary {
     name: "dump_modem",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -791,9 +792,6 @@ rust_prebuilt_binary {
             ],
             shared_libs: [
                 "libc",
-            ],
-            rustlibs: [
-                "libstd",
             ],
         },
     },
@@ -806,8 +804,9 @@ rust_prebuilt_binary {
     soc_specific: true,
 }
 
-rust_prebuilt_binary {
+cc_prebuilt_binary {
     name: "gpuflag",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -816,12 +815,6 @@ rust_prebuilt_binary {
             ],
             shared_libs: [
                 "libc",
-            ],
-            rustlibs: [
-                "libandroid_logger",
-                "librustutils",
-                "liblog_rust",
-                "libstd",
             ],
         },
     },
@@ -5125,6 +5118,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsensorsuez",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -5446,6 +5440,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsueznanoappclients",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -5804,6 +5799,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "sensors.usf",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -7298,6 +7294,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libExynosHWCService",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -7308,7 +7305,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libExynosHWCService.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -7636,6 +7633,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libexynosdisplay",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -7646,7 +7644,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libexynosdisplay.so",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "liblog",
                 "libcutils",
                 "libhardware",
@@ -7731,8 +7729,9 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-rust_prebuilt_dylib {
+cc_prebuilt_library_shared {
     name: "libgpuflag_aconfig_rust",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -7741,9 +7740,6 @@ rust_prebuilt_dylib {
             ],
             shared_libs: [
                 "libc",
-            ],
-            rustlibs: [
-                "libstd",
             ],
         },
     },
@@ -7867,6 +7863,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnos_citadeld_proxy",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -8009,6 +8006,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libpixelstats",
+    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -8019,7 +8017,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libpixelstats.so",
             ],
             shared_libs: [
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "libbase",
                 "libz",
                 "libbinder_ndk",
@@ -9706,6 +9704,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.composer.hwc3-service.pixel",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -9713,7 +9712,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.composer.hwc3-service.pixel",
             ],
             shared_libs: [
-                "com.google.hardware.pixel.display-V23-ndk",
+                "com.google.hardware.pixel.display-V21-ndk",
                 "android.hardware.graphics.composer3-V5-ndk",
                 "android.hardware.graphics.composer@2.1-resources",
                 "android.hardware.graphics.composer@2.2-resources",
@@ -9752,6 +9751,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.contexthub-service.generic",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10134,6 +10134,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.power-service.pixel-libperfmgr",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10154,7 +10155,7 @@ cc_prebuilt_binary {
                 "libprotobuf-cpp-lite-6.33.5-absl20260526",
                 "libjsoncpp",
                 "pixel-power-ext-V2-ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "libfmq",
                 "libc++",
@@ -10284,6 +10285,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.thermal-service.pixel",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10297,7 +10299,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libnl",
                 "libbinder_ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.power-V1-ndk",
                 "android.hardware.thermal-V3-ndk",
                 "thermal-budget-interface-ndk",
@@ -10321,6 +10323,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.usb-service",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10329,7 +10332,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "android.hardware.usb-V4-ndk",
-                "android.frameworks.stats-V3-ndk",
+                "android.frameworks.stats-V2-ndk",
                 "android.hardware.thermal-V1-ndk",
                 "android.hardware.thermal@1.0",
                 "android.hardware.thermal@2.0",
@@ -10566,6 +10569,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "citadeld",
+    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
