@@ -5799,7 +5799,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "sensors.usf",
-    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -7294,7 +7293,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libExynosHWCService",
-    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -8005,7 +8003,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libpixelstats",
-    check_elf_files: false,
     owner: "google",
     strip: {
         none: true,
@@ -9703,7 +9700,6 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.composer.hwc3-service.pixel",
-    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10133,7 +10129,6 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.power-service.pixel-libperfmgr",
-    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10284,7 +10279,6 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.thermal-service.pixel",
-    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
@@ -10322,7 +10316,6 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.usb-service",
-    check_elf_files: false,
     owner: "google",
     target: {
         android_arm64: {
