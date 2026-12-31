@@ -8003,6 +8003,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libpixelstats",
+    enabled: false,
     owner: "google",
     strip: {
         none: true,
