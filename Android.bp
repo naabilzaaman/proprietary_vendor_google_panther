@@ -11230,6 +11230,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "pixelstats-vendor",
+    enabled: false,
     owner: "google",
     target: {
         android_arm64: {
